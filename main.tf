@@ -5,6 +5,8 @@ resource "local_file" "faizan" {
   content  = "This is ${each.value}"              # Required attribute
 }
 
+variable "webserver" {}
+
 #variable "webserver" {
  # type    = list(string)  # Correct type
   #default = ["webserver1", "webserver2", "webserver3"]  # Correct syntax
